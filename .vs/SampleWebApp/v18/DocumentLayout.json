@@ -1,0 +1,498 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6D9E7904-B2AC-49E3-83A7-6B48876F46B9}|Tests\\Tests.csproj|d:\\users\\chakrit.l\\dev\\samplemvcwebapp\\tests\\unittests\\group03servicelayer\\test10disimple.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D9E7904-B2AC-49E3-83A7-6B48876F46B9}|Tests\\Tests.csproj|solutionrelative:tests\\unittests\\group03servicelayer\\test10disimple.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{264E1878-12DE-4099-B8D7-CC53A73FEA49}|DataLayer\\DataLayer.csproj|d:\\users\\chakrit.l\\dev\\samplemvcwebapp\\datalayer\\dataclasses\\samplewebappdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{264E1878-12DE-4099-B8D7-CC53A73FEA49}|DataLayer\\DataLayer.csproj|solutionrelative:datalayer\\dataclasses\\samplewebappdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{264E1878-12DE-4099-B8D7-CC53A73FEA49}|DataLayer\\DataLayer.csproj|d:\\users\\chakrit.l\\dev\\samplemvcwebapp\\datalayer\\dataclasses\\concrete\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{264E1878-12DE-4099-B8D7-CC53A73FEA49}|DataLayer\\DataLayer.csproj|solutionrelative:datalayer\\dataclasses\\concrete\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{264E1878-12DE-4099-B8D7-CC53A73FEA49}|DataLayer\\DataLayer.csproj|d:\\users\\chakrit.l\\dev\\samplemvcwebapp\\datalayer\\dataclasses\\efconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{264E1878-12DE-4099-B8D7-CC53A73FEA49}|DataLayer\\DataLayer.csproj|solutionrelative:datalayer\\dataclasses\\efconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2813927-0F38-43C3-B47C-AE8F00D50CAE}|ServiceLayer\\ServiceLayer.csproj|D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\servicelayer\\startup\\servicelayerinitialise.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2813927-0F38-43C3-B47C-AE8F00D50CAE}|ServiceLayer\\ServiceLayer.csproj|solutionrelative:servicelayer\\startup\\servicelayerinitialise.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFFEE5E0-3B99-46E0-9A82-2E74621C17C5}|SampleWebApp\\SampleWebApp.csproj|d:\\users\\chakrit.l\\dev\\samplemvcwebapp\\samplewebapp\\views\\blogs\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFFEE5E0-3B99-46E0-9A82-2E74621C17C5}|SampleWebApp\\SampleWebApp.csproj|solutionrelative:samplewebapp\\views\\blogs\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFFEE5E0-3B99-46E0-9A82-2E74621C17C5}|SampleWebApp\\SampleWebApp.csproj|D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\samplewebapp\\infrastructure\\tracegenericlogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFFEE5E0-3B99-46E0-9A82-2E74621C17C5}|SampleWebApp\\SampleWebApp.csproj|solutionrelative:samplewebapp\\infrastructure\\tracegenericlogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFFEE5E0-3B99-46E0-9A82-2E74621C17C5}|SampleWebApp\\SampleWebApp.csproj|D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\samplewebapp\\infrastructure\\log4netgenericlogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFFEE5E0-3B99-46E0-9A82-2E74621C17C5}|SampleWebApp\\SampleWebApp.csproj|solutionrelative:samplewebapp\\infrastructure\\log4netgenericlogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFFEE5E0-3B99-46E0-9A82-2E74621C17C5}|SampleWebApp\\SampleWebApp.csproj|D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\samplewebapp\\infrastructure\\dimodelbinder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFFEE5E0-3B99-46E0-9A82-2E74621C17C5}|SampleWebApp\\SampleWebApp.csproj|solutionrelative:samplewebapp\\infrastructure\\dimodelbinder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFFEE5E0-3B99-46E0-9A82-2E74621C17C5}|SampleWebApp\\SampleWebApp.csproj|D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\samplewebapp\\infrastructure\\autofacdi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFFEE5E0-3B99-46E0-9A82-2E74621C17C5}|SampleWebApp\\SampleWebApp.csproj|solutionrelative:samplewebapp\\infrastructure\\autofacdi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFFEE5E0-3B99-46E0-9A82-2E74621C17C5}|SampleWebApp\\SampleWebApp.csproj|d:\\users\\chakrit.l\\dev\\samplemvcwebapp\\samplewebapp\\infrastructure\\validationhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFFEE5E0-3B99-46E0-9A82-2E74621C17C5}|SampleWebApp\\SampleWebApp.csproj|solutionrelative:samplewebapp\\infrastructure\\validationhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFFEE5E0-3B99-46E0-9A82-2E74621C17C5}|SampleWebApp\\SampleWebApp.csproj|d:\\users\\chakrit.l\\dev\\samplemvcwebapp\\samplewebapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFFEE5E0-3B99-46E0-9A82-2E74621C17C5}|SampleWebApp\\SampleWebApp.csproj|solutionrelative:samplewebapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFFEE5E0-3B99-46E0-9A82-2E74621C17C5}|SampleWebApp\\SampleWebApp.csproj|D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\samplewebapp\\controllers\\blogscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFFEE5E0-3B99-46E0-9A82-2E74621C17C5}|SampleWebApp\\SampleWebApp.csproj|solutionrelative:samplewebapp\\controllers\\blogscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFFEE5E0-3B99-46E0-9A82-2E74621C17C5}|SampleWebApp\\SampleWebApp.csproj|d:\\users\\chakrit.l\\dev\\samplemvcwebapp\\samplewebapp\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{CFFEE5E0-3B99-46E0-9A82-2E74621C17C5}|SampleWebApp\\SampleWebApp.csproj|solutionrelative:samplewebapp\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFFEE5E0-3B99-46E0-9A82-2E74621C17C5}|SampleWebApp\\SampleWebApp.csproj|D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\samplewebapp\\views\\blogs\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFFEE5E0-3B99-46E0-9A82-2E74621C17C5}|SampleWebApp\\SampleWebApp.csproj|solutionrelative:samplewebapp\\views\\blogs\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2813927-0F38-43C3-B47C-AE8F00D50CAE}|ServiceLayer\\ServiceLayer.csproj|D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\servicelayer\\uiclasses\\dropdownlisttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2813927-0F38-43C3-B47C-AE8F00D50CAE}|ServiceLayer\\ServiceLayer.csproj|solutionrelative:servicelayer\\uiclasses\\dropdownlisttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2813927-0F38-43C3-B47C-AE8F00D50CAE}|ServiceLayer\\ServiceLayer.csproj|D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\servicelayer\\startup\\servicelayermodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2813927-0F38-43C3-B47C-AE8F00D50CAE}|ServiceLayer\\ServiceLayer.csproj|solutionrelative:servicelayer\\startup\\servicelayermodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2813927-0F38-43C3-B47C-AE8F00D50CAE}|ServiceLayer\\ServiceLayer.csproj|D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\servicelayer\\blogservices\\bloglistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2813927-0F38-43C3-B47C-AE8F00D50CAE}|ServiceLayer\\ServiceLayer.csproj|solutionrelative:servicelayer\\blogservices\\bloglistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFFEE5E0-3B99-46E0-9A82-2E74621C17C5}|SampleWebApp\\SampleWebApp.csproj|D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\samplewebapp\\controllers\\postscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFFEE5E0-3B99-46E0-9A82-2E74621C17C5}|SampleWebApp\\SampleWebApp.csproj|solutionrelative:samplewebapp\\controllers\\postscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFFEE5E0-3B99-46E0-9A82-2E74621C17C5}|SampleWebApp\\SampleWebApp.csproj|D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\samplewebapp\\project_readme.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFFEE5E0-3B99-46E0-9A82-2E74621C17C5}|SampleWebApp\\SampleWebApp.csproj|solutionrelative:samplewebapp\\project_readme.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFFEE5E0-3B99-46E0-9A82-2E74621C17C5}|SampleWebApp\\SampleWebApp.csproj|D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\samplewebapp\\log4net.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{CFFEE5E0-3B99-46E0-9A82-2E74621C17C5}|SampleWebApp\\SampleWebApp.csproj|solutionrelative:samplewebapp\\log4net.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|Tests||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|SampleWebApp||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D9E7904-B2AC-49E3-83A7-6B48876F46B9}|Tests\\Tests.csproj|D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\tests\\unittests\\group01datalayer\\test10setupblogs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D9E7904-B2AC-49E3-83A7-6B48876F46B9}|Tests\\Tests.csproj|solutionrelative:tests\\unittests\\group01datalayer\\test10setupblogs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D9E7904-B2AC-49E3-83A7-6B48876F46B9}|Tests\\Tests.csproj|D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\tests\\dependencyitems\\servicetypeclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D9E7904-B2AC-49E3-83A7-6B48876F46B9}|Tests\\Tests.csproj|solutionrelative:tests\\dependencyitems\\servicetypeclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D9E7904-B2AC-49E3-83A7-6B48876F46B9}|Tests\\Tests.csproj|D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\tests\\dependencyitems\\classtotestclasswithprivatector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D9E7904-B2AC-49E3-83A7-6B48876F46B9}|Tests\\Tests.csproj|solutionrelative:tests\\dependencyitems\\classtotestclasswithprivatector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D9E7904-B2AC-49E3-83A7-6B48876F46B9}|Tests\\Tests.csproj|D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\tests\\dependencyitems\\classwithprivatector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D9E7904-B2AC-49E3-83A7-6B48876F46B9}|Tests\\Tests.csproj|solutionrelative:tests\\dependencyitems\\classwithprivatector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D9E7904-B2AC-49E3-83A7-6B48876F46B9}|Tests\\Tests.csproj|D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\tests\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6D9E7904-B2AC-49E3-83A7-6B48876F46B9}|Tests\\Tests.csproj|solutionrelative:tests\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D9E7904-B2AC-49E3-83A7-6B48876F46B9}|Tests\\Tests.csproj|D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\tests\\unittests\\group06mvc\\test02validation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D9E7904-B2AC-49E3-83A7-6B48876F46B9}|Tests\\Tests.csproj|solutionrelative:tests\\unittests\\group06mvc\\test02validation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Test10DiSimple.cs",
+              "DocumentMoniker": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\Tests\\UnitTests\\Group03ServiceLayer\\Test10DiSimple.cs",
+              "RelativeDocumentMoniker": "Tests\\UnitTests\\Group03ServiceLayer\\Test10DiSimple.cs",
+              "ToolTip": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\Tests\\UnitTests\\Group03ServiceLayer\\Test10DiSimple.cs",
+              "RelativeToolTip": "Tests\\UnitTests\\Group03ServiceLayer\\Test10DiSimple.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T08:43:03.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SampleWebAppDb.cs",
+              "DocumentMoniker": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\DataLayer\\DataClasses\\SampleWebAppDb.cs",
+              "RelativeDocumentMoniker": "DataLayer\\DataClasses\\SampleWebAppDb.cs",
+              "ToolTip": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\DataLayer\\DataClasses\\SampleWebAppDb.cs",
+              "RelativeToolTip": "DataLayer\\DataClasses\\SampleWebAppDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T08:42:40.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Post.cs",
+              "DocumentMoniker": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\DataLayer\\DataClasses\\Concrete\\Post.cs",
+              "RelativeDocumentMoniker": "DataLayer\\DataClasses\\Concrete\\Post.cs",
+              "ToolTip": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\DataLayer\\DataClasses\\Concrete\\Post.cs",
+              "RelativeToolTip": "DataLayer\\DataClasses\\Concrete\\Post.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T08:42:27.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EfConfiguration.cs",
+              "DocumentMoniker": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\DataLayer\\DataClasses\\EfConfiguration.cs",
+              "RelativeDocumentMoniker": "DataLayer\\DataClasses\\EfConfiguration.cs",
+              "ToolTip": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\DataLayer\\DataClasses\\EfConfiguration.cs",
+              "RelativeToolTip": "DataLayer\\DataClasses\\EfConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T08:42:25.568Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\SampleWebApp\\Views\\Blogs\\Index.cshtml",
+              "RelativeDocumentMoniker": "SampleWebApp\\Views\\Blogs\\Index.cshtml",
+              "ToolTip": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\SampleWebApp\\Views\\Blogs\\Index.cshtml",
+              "RelativeToolTip": "SampleWebApp\\Views\\Blogs\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-13T08:42:02.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ValidationHelper.cs",
+              "DocumentMoniker": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\SampleWebApp\\Infrastructure\\ValidationHelper.cs",
+              "RelativeDocumentMoniker": "SampleWebApp\\Infrastructure\\ValidationHelper.cs",
+              "ToolTip": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\SampleWebApp\\Infrastructure\\ValidationHelper.cs",
+              "RelativeToolTip": "SampleWebApp\\Infrastructure\\ValidationHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T08:41:33.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\SampleWebApp\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "SampleWebApp\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\SampleWebApp\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "SampleWebApp\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T08:41:26.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\SampleWebApp\\Views\\Web.config",
+              "RelativeDocumentMoniker": "SampleWebApp\\Views\\Web.config",
+              "ToolTip": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\SampleWebApp\\Views\\Web.config",
+              "RelativeToolTip": "SampleWebApp\\Views\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-01-12T08:08:35.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AutofacDi.cs",
+              "DocumentMoniker": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\SampleWebApp\\Infrastructure\\AutofacDi.cs",
+              "RelativeDocumentMoniker": "SampleWebApp\\Infrastructure\\AutofacDi.cs",
+              "ToolTip": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\SampleWebApp\\Infrastructure\\AutofacDi.cs",
+              "RelativeToolTip": "SampleWebApp\\Infrastructure\\AutofacDi.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T08:06:31.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DiModelBinder.cs",
+              "DocumentMoniker": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\SampleWebApp\\Infrastructure\\DiModelBinder.cs",
+              "RelativeDocumentMoniker": "SampleWebApp\\Infrastructure\\DiModelBinder.cs",
+              "ToolTip": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\SampleWebApp\\Infrastructure\\DiModelBinder.cs",
+              "RelativeToolTip": "SampleWebApp\\Infrastructure\\DiModelBinder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T08:06:35.206Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Log4NetGenericLogger.cs",
+              "DocumentMoniker": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\SampleWebApp\\Infrastructure\\Log4NetGenericLogger.cs",
+              "RelativeDocumentMoniker": "SampleWebApp\\Infrastructure\\Log4NetGenericLogger.cs",
+              "ToolTip": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\SampleWebApp\\Infrastructure\\Log4NetGenericLogger.cs",
+              "RelativeToolTip": "SampleWebApp\\Infrastructure\\Log4NetGenericLogger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T08:06:36.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ServiceLayerInitialise.cs",
+              "DocumentMoniker": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\ServiceLayer\\Startup\\ServiceLayerInitialise.cs",
+              "RelativeDocumentMoniker": "ServiceLayer\\Startup\\ServiceLayerInitialise.cs",
+              "ToolTip": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\ServiceLayer\\Startup\\ServiceLayerInitialise.cs",
+              "RelativeToolTip": "ServiceLayer\\Startup\\ServiceLayerInitialise.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T08:07:59.64Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PostsController.cs",
+              "DocumentMoniker": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\SampleWebApp\\Controllers\\PostsController.cs",
+              "RelativeDocumentMoniker": "SampleWebApp\\Controllers\\PostsController.cs",
+              "ToolTip": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\SampleWebApp\\Controllers\\PostsController.cs",
+              "RelativeToolTip": "SampleWebApp\\Controllers\\PostsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T08:07:05.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TraceGenericLogger.cs",
+              "DocumentMoniker": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\SampleWebApp\\Infrastructure\\TraceGenericLogger.cs",
+              "RelativeDocumentMoniker": "SampleWebApp\\Infrastructure\\TraceGenericLogger.cs",
+              "ToolTip": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\SampleWebApp\\Infrastructure\\TraceGenericLogger.cs",
+              "RelativeToolTip": "SampleWebApp\\Infrastructure\\TraceGenericLogger.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAADUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T08:06:37.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BlogListDto.cs",
+              "DocumentMoniker": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\ServiceLayer\\BlogServices\\BlogListDto.cs",
+              "RelativeDocumentMoniker": "ServiceLayer\\BlogServices\\BlogListDto.cs",
+              "ToolTip": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\ServiceLayer\\BlogServices\\BlogListDto.cs",
+              "RelativeToolTip": "ServiceLayer\\BlogServices\\BlogListDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T08:07:54.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ServiceLayerModule.cs",
+              "DocumentMoniker": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\ServiceLayer\\Startup\\ServiceLayerModule.cs",
+              "RelativeDocumentMoniker": "ServiceLayer\\Startup\\ServiceLayerModule.cs",
+              "ToolTip": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\ServiceLayer\\Startup\\ServiceLayerModule.cs",
+              "RelativeToolTip": "ServiceLayer\\Startup\\ServiceLayerModule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T08:08:02.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DropDownListType.cs",
+              "DocumentMoniker": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\ServiceLayer\\UiClasses\\DropDownListType.cs",
+              "RelativeDocumentMoniker": "ServiceLayer\\UiClasses\\DropDownListType.cs",
+              "ToolTip": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\ServiceLayer\\UiClasses\\DropDownListType.cs",
+              "RelativeToolTip": "ServiceLayer\\UiClasses\\DropDownListType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T08:08:07.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\SampleWebApp\\Views\\Blogs\\Create.cshtml",
+              "RelativeDocumentMoniker": "SampleWebApp\\Views\\Blogs\\Create.cshtml",
+              "ToolTip": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\SampleWebApp\\Views\\Blogs\\Create.cshtml",
+              "RelativeToolTip": "SampleWebApp\\Views\\Blogs\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-12T08:08:28.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BlogsController.cs",
+              "DocumentMoniker": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\SampleWebApp\\Controllers\\BlogsController.cs",
+              "RelativeDocumentMoniker": "SampleWebApp\\Controllers\\BlogsController.cs",
+              "ToolTip": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\SampleWebApp\\Controllers\\BlogsController.cs",
+              "RelativeToolTip": "SampleWebApp\\Controllers\\BlogsController.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAAAGQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T08:06:52.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Project_Readme.html",
+              "DocumentMoniker": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\SampleWebApp\\Project_Readme.html",
+              "RelativeDocumentMoniker": "SampleWebApp\\Project_Readme.html",
+              "ToolTip": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\SampleWebApp\\Project_Readme.html",
+              "RelativeToolTip": "SampleWebApp\\Project_Readme.html",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-01-12T08:06:20.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Log4Net.xml",
+              "DocumentMoniker": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\SampleWebApp\\Log4Net.xml",
+              "RelativeDocumentMoniker": "SampleWebApp\\Log4Net.xml",
+              "ToolTip": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\SampleWebApp\\Log4Net.xml",
+              "RelativeToolTip": "SampleWebApp\\Log4Net.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-01-12T08:06:02.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "SampleWebApp",
+              "DocumentMoniker": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\SampleWebApp\\SampleWebApp.csproj",
+              "RelativeDocumentMoniker": "SampleWebApp\\SampleWebApp.csproj",
+              "ToolTip": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\SampleWebApp\\SampleWebApp.csproj",
+              "RelativeToolTip": "SampleWebApp\\SampleWebApp.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-01-12T08:05:51.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Test10SetupBlogs.cs",
+              "DocumentMoniker": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\Tests\\UnitTests\\Group01DataLayer\\Test10SetupBlogs.cs",
+              "RelativeDocumentMoniker": "Tests\\UnitTests\\Group01DataLayer\\Test10SetupBlogs.cs",
+              "ToolTip": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\Tests\\UnitTests\\Group01DataLayer\\Test10SetupBlogs.cs",
+              "RelativeToolTip": "Tests\\UnitTests\\Group01DataLayer\\Test10SetupBlogs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T08:01:24.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ClassWithPrivateCtor.cs",
+              "DocumentMoniker": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\Tests\\DependencyItems\\ClassWithPrivateCtor.cs",
+              "RelativeDocumentMoniker": "Tests\\DependencyItems\\ClassWithPrivateCtor.cs",
+              "ToolTip": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\Tests\\DependencyItems\\ClassWithPrivateCtor.cs",
+              "RelativeToolTip": "Tests\\DependencyItems\\ClassWithPrivateCtor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T07:58:02.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ServiceTypeClass.cs",
+              "DocumentMoniker": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\Tests\\DependencyItems\\ServiceTypeClass.cs",
+              "RelativeDocumentMoniker": "Tests\\DependencyItems\\ServiceTypeClass.cs",
+              "ToolTip": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\Tests\\DependencyItems\\ServiceTypeClass.cs",
+              "RelativeToolTip": "Tests\\DependencyItems\\ServiceTypeClass.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T07:57:59.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ClassToTestClassWithPrivateCtor.cs",
+              "DocumentMoniker": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\Tests\\DependencyItems\\ClassToTestClassWithPrivateCtor.cs",
+              "RelativeDocumentMoniker": "Tests\\DependencyItems\\ClassToTestClassWithPrivateCtor.cs",
+              "ToolTip": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\Tests\\DependencyItems\\ClassToTestClassWithPrivateCtor.cs",
+              "RelativeToolTip": "Tests\\DependencyItems\\ClassToTestClassWithPrivateCtor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T07:57:23.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\Tests\\App.config",
+              "RelativeDocumentMoniker": "Tests\\App.config",
+              "ToolTip": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\Tests\\App.config",
+              "RelativeToolTip": "Tests\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-01-12T07:57:09.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Tests",
+              "DocumentMoniker": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\Tests\\Tests.csproj",
+              "RelativeDocumentMoniker": "Tests\\Tests.csproj",
+              "ToolTip": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\Tests\\Tests.csproj",
+              "RelativeToolTip": "Tests\\Tests.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-01-12T07:56:51.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Test02Validation.cs",
+              "DocumentMoniker": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\Tests\\UnitTests\\Group06Mvc\\Test02Validation.cs",
+              "RelativeDocumentMoniker": "Tests\\UnitTests\\Group06Mvc\\Test02Validation.cs",
+              "ToolTip": "D:\\Users\\chakrit.l\\dev\\SampleMvcWebApp\\Tests\\UnitTests\\Group06Mvc\\Test02Validation.cs",
+              "RelativeToolTip": "Tests\\UnitTests\\Group06Mvc\\Test02Validation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T07:24:52.679Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
