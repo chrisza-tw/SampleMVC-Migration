@@ -39,7 +39,7 @@ namespace Tests.UnitTests.Group01DataLayer
     class Test13Validation
     {
 
-        [TestFixtureSetUp]
+        [OneTimeSetUp]
         public void SetUpFixture()
         {
             using (var db = new SampleWebAppDb())

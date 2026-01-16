@@ -25,10 +25,9 @@
 // SOFTWARE.
 #endregion
 using System.Collections.Generic;
-using System.Collections.Specialized;
 using System.ComponentModel.DataAnnotations;
-using System.Globalization;
-using System.Web.Mvc;
+using System.Linq;
+using Microsoft.AspNetCore.Mvc.ModelBinding;
 
 namespace Tests.Helpers
 {
@@ -67,34 +66,30 @@ namespace Tests.Helpers
             }
         }
 
-
-        private class TestController : Controller
-        {
-            public ActionResult ValidDateTestModel(TestModel model)
-            {
-                // ReSharper disable once Mvc.ViewNotResolved
-                return View(model);
-            }
-        }
-
         public static ModelStateDictionary ReturnModelState(this TestModel model)
         {
-            var testController = new TestController();
+            var modelState = new ModelStateDictionary();
+            var validationContext = new ValidationContext(model);
+            var validationResults = new List<ValidationResult>();
 
-            var modelBinder = new ModelBindingContext()
+            Validator.TryValidateObject(model, validationContext, validationResults, true);
+
+            foreach (var validationResult in validationResults)
             {
-                ModelMetadata = ModelMetadataProviders.Current.GetMetadataForType(
-                                  () => model, model.GetType()),
-                ValueProvider = new NameValueCollectionValueProvider(
-                                    new NameValueCollection(), CultureInfo.InvariantCulture)
-            };
-            var binder = new DefaultModelBinder().BindModel(
-                             new ControllerContext(), modelBinder);
-            testController.ModelState.Clear();
-            testController.ModelState.Merge(modelBinder.ModelState);
+                if (validationResult.MemberNames != null && validationResult.MemberNames.Any())
+                {
+                    foreach (var memberName in validationResult.MemberNames)
+                    {
+                        modelState.AddModelError(memberName, validationResult.ErrorMessage);
+                    }
+                }
+                else
+                {
+                    modelState.AddModelError(string.Empty, validationResult.ErrorMessage);
+                }
+            }
 
-            var viewResult = (ViewResult) testController.ValidDateTestModel(model);
-            return viewResult.ViewData.ModelState;
+            return modelState;
         }
 
 
