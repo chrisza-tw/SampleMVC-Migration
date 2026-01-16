@@ -226,7 +226,7 @@ namespace Tests.UnitTests.Group01DataLayer
                 //VERIFY
                 status.IsValid.ShouldEqual(true, status.Errors);
                 snap.CheckSnapShot(db);
-                Assert.GreaterOrEqual(db.Posts.First().LastUpdated.Subtract(originalDateTime).Milliseconds, 400);
+                Assert.That(db.Posts.First().LastUpdated.Subtract(originalDateTime).Milliseconds, Is.GreaterThanOrEqualTo(400));
             }
         }
 
@@ -299,7 +299,7 @@ namespace Tests.UnitTests.Group01DataLayer
                 status.IsValid.ShouldEqual(true, status.Errors);
                 snap.CheckSnapShot(db,1,2);
                 var loadedPost = db.Posts.Single(x => x.PostId == firstPostUntracked.PostId);
-                Assert.GreaterOrEqual(loadedPost.LastUpdated.Subtract(originalDateTime).Milliseconds, 400);
+                Assert.That(loadedPost.LastUpdated.Subtract(originalDateTime).Milliseconds, Is.GreaterThanOrEqualTo(400));
             }
         }
 
@@ -324,7 +324,7 @@ namespace Tests.UnitTests.Group01DataLayer
                 snap.CheckSnapShot(db,1,2);
                 var loadedPost = db.Posts.Include( x => x.Blogger).Include( x => x.Tags).Single(x => x.PostId == firstPostUntracked.PostId);
                 loadedPost.Blogger.BlogId.ShouldEqual(db.Blogs.First().BlogId);
-                CollectionAssert.AreEquivalent(db.Tags.Take(2).Select(x => x.TagId), loadedPost.Tags.Select(x => x.TagId));
+                Assert.That(loadedPost.Tags.Select(x => x.TagId), Is.EquivalentTo(db.Tags.Take(2).Select(x => x.TagId)));
             }
         }
     }

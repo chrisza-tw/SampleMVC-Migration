@@ -50,7 +50,7 @@ namespace Tests.UnitTests.Group03ServiceLayer
             using (var lifetimeScope = container.BeginLifetimeScope())
             {
                 var instance = lifetimeScope.Resolve<ISimpleClass>();
-                Assert.NotNull(instance);
+                Assert.That(instance, Is.Not.Null);
                 (instance is SimpleClass).ShouldEqual(true);
             }
 
@@ -73,9 +73,9 @@ namespace Tests.UnitTests.Group03ServiceLayer
                 instance2 = lifetimeScope.Resolve<ISimpleClass>();
 
             //Verify
-            Assert.NotNull(instance1);
-            Assert.NotNull(instance2);
-            Assert.AreNotSame(instance1, instance2);
+            Assert.That(instance1, Is.Not.Null);
+            Assert.That(instance2, Is.Not.Null);
+            Assert.That(instance1, Is.Not.SameAs(instance2));
 
         }
 
@@ -97,9 +97,9 @@ namespace Tests.UnitTests.Group03ServiceLayer
                 instance2 = lifetimeScope.Resolve<ISimpleClass>();
 
             //Verify
-            Assert.NotNull(instance1);
-            Assert.NotNull(instance2);
-            Assert.AreSame(instance1, instance2);
+            Assert.That(instance1, Is.Not.Null);
+            Assert.That(instance2, Is.Not.Null);
+            Assert.That(instance1, Is.SameAs(instance2));
 
         }
 
@@ -118,19 +118,19 @@ namespace Tests.UnitTests.Group03ServiceLayer
             {
                 scope1Instance1 = lifetimeScope.Resolve<ISimpleClass>();
                 scope1Instance2 = lifetimeScope.Resolve<ISimpleClass>();
-                Assert.NotNull(scope1Instance1);
-                Assert.NotNull(scope1Instance2);
-                Assert.AreSame(scope1Instance1, scope1Instance2);
+                Assert.That(scope1Instance1, Is.Not.Null);
+                Assert.That(scope1Instance2, Is.Not.Null);
+                Assert.That(scope1Instance1, Is.SameAs(scope1Instance2));
             }
 
             using (var lifetimeScope = container.BeginLifetimeScope())
             {
                 ISimpleClass scope2Instance1 = lifetimeScope.Resolve<ISimpleClass>();
-                Assert.NotNull(scope2Instance1);
-                Assert.NotNull(scope1Instance1);
-                Assert.NotNull(scope1Instance2);
-                Assert.AreNotSame(scope1Instance1, scope2Instance1);
-                Assert.AreNotSame(scope1Instance1, scope2Instance1);
+                Assert.That(scope2Instance1, Is.Not.Null);
+                Assert.That(scope1Instance1, Is.Not.Null);
+                Assert.That(scope1Instance2, Is.Not.Null);
+                Assert.That(scope1Instance1, Is.Not.SameAs(scope2Instance1));
+                Assert.That(scope1Instance1, Is.Not.SameAs(scope2Instance1));
             }
 
         }
@@ -151,7 +151,7 @@ namespace Tests.UnitTests.Group03ServiceLayer
             using (var lifetimeScope = container.BeginLifetimeScope())
             {
                 var instance = lifetimeScope.Resolve<IConstructorParamClass>();
-                Assert.NotNull(instance);
+                Assert.That(instance, Is.Not.Null);
                 instance.MyInt.ShouldEqual(42);
             }
 
@@ -177,7 +177,7 @@ namespace Tests.UnitTests.Group03ServiceLayer
             var mydisp = container.Resolve<IMyDisposableClass>();
 
             //Verify
-            Assert.NotNull(mydisp);
+            Assert.That(mydisp, Is.Not.Null);
             _numTimeDisposeCalled.ShouldEqual(0);
 
         }
@@ -196,7 +196,7 @@ namespace Tests.UnitTests.Group03ServiceLayer
             using (var lifetimeScope = container.BeginLifetimeScope())
             {
                 var mydisp = lifetimeScope.Resolve<IMyDisposableClass>();
-                Assert.NotNull(mydisp);
+                Assert.That(mydisp, Is.Not.Null);
             }
 
             //Verify
@@ -219,7 +219,7 @@ namespace Tests.UnitTests.Group03ServiceLayer
             using (var lifetimeScope = container.BeginLifetimeScope())
             {
                 var instance = lifetimeScope.Resolve<IGenericInterface<SimpleClass>>();
-                Assert.NotNull(instance);
+                Assert.That(instance, Is.Not.Null);
                 (instance is GenericInterface<SimpleClass>).ShouldEqual(true);
                 instance.GetTypeName().ShouldEqual(typeof(SimpleClass).Name);
             }
@@ -239,7 +239,7 @@ namespace Tests.UnitTests.Group03ServiceLayer
             using (var lifetimeScope = container.BeginLifetimeScope())
             {
                 var instance = lifetimeScope.Resolve<IGenericInterface<SimpleClass>>();
-                Assert.NotNull(instance);
+                Assert.That(instance, Is.Not.Null);
                 (instance is GenericInterface<SimpleClass>).ShouldEqual(true);
                 instance.GetTypeName().ShouldEqual(typeof(SimpleClass).Name);
             }
@@ -287,7 +287,7 @@ namespace Tests.UnitTests.Group03ServiceLayer
             using (var lifetimeScope = container.BeginLifetimeScope())
             {
                 var instance = lifetimeScope.Resolve<IClassToTestClassWithPrivateCtor<IClassWithPrivateCtor>>();
-                Assert.NotNull(instance);
+                Assert.That(instance, Is.Not.Null);
                 (instance is ClassToTestClassWithPrivateCtor<IClassWithPrivateCtor>).ShouldEqual(true);
             }
 

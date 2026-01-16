@@ -69,9 +69,9 @@ namespace Tests.UnitTests.Group03ServiceLayer
             {
                 var instance1 = lifetimeScope.Resolve<IGenericServicesDbContext>();
                 var instance2 = lifetimeScope.Resolve<IGenericServicesDbContext>();
-                Assert.NotNull(instance1);
+                Assert.That(instance1, Is.Not.Null);
                 (instance1 is SampleWebAppDb).ShouldEqual(true);
-                Assert.AreSame(instance1, instance2);                       //check that lifetimescope is working
+                Assert.That(instance1, Is.SameAs(instance2));                       //check that lifetimescope is working
             }
         }
 
@@ -104,7 +104,7 @@ namespace Tests.UnitTests.Group03ServiceLayer
             using (var lifetimeScope = container.BeginLifetimeScope())
             {
                 var instance = lifetimeScope.Resolve<IListService>();
-                Assert.NotNull(instance);
+                Assert.That(instance, Is.Not.Null);
                 (instance is ListService).ShouldEqual(true);
             }
         }
@@ -152,14 +152,14 @@ namespace Tests.UnitTests.Group03ServiceLayer
                 //DataLayer - repositories
                 var db1 = lifetimeScope.Resolve<IGenericServicesDbContext>();
                 var db2 = lifetimeScope.Resolve<IGenericServicesDbContext>();
-                Assert.NotNull(db1);
-                Assert.AreSame(db1, db2);                       //check that lifetimescope is working
+                Assert.That(db1, Is.Not.Null);
+                Assert.That(db1, Is.SameAs(db2));                       //check that lifetimescope is working
 
                 //ServiceLayer - complex
                 var service1 = lifetimeScope.Resolve<IListService>();
                 var service2 = lifetimeScope.Resolve<IListService>();
-                Assert.NotNull(service1);
-                Assert.AreNotSame(service1, service2);                       //check transient
+                Assert.That(service1, Is.Not.Null);
+                Assert.That(service1, Is.Not.SameAs(service2));                       //check transient
                 (service1 is ListService).ShouldEqual(true);
             }
         }

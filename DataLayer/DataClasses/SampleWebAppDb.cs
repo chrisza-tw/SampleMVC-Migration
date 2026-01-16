@@ -40,7 +40,7 @@ using GenericServices;
 namespace DataLayer.DataClasses
 {
 
-    public class SampleWebAppDb : DbContext
+    public class SampleWebAppDb : DbContext, GenericServices.Core.IGenericSaveChanges
     {
         internal const string NameOfConnectionString = "SampleWebAppDb";
 
@@ -109,6 +109,14 @@ namespace DataLayer.DataClasses
             HandleChangeTracking();
             ValidateEntities();
             return base.SaveChangesAsync(cancellationToken);
+        }
+
+        /// <summary>
+        /// Implementation for IGenericSaveChanges
+        /// </summary>
+        Task<int> GenericServices.Core.IGenericSaveChanges.SaveChangesAsync()
+        {
+            return SaveChangesAsync(default(CancellationToken));
         }
 
         /// <summary>
