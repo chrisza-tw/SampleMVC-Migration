@@ -25,24 +25,14 @@
 // SOFTWARE.
 #endregion
 
-using System.Data.Entity;
-using System.Data.Entity.SqlServer;
-
 namespace DataLayer.DataClasses
 {
-    public class EfConfiguration : DbConfiguration
+    public static class EfConfiguration
     {
         /// <summary>
         /// This flag should be set to true if we are working with an Azure database.
-        /// It should be set before EF uses the configuration, i.e. beofre the first access 
+        /// It should be set before EF uses the configuration, i.e. beofre the first access
         /// </summary>
         public static bool IsAzure { get; internal set; }
-
-        public EfConfiguration()
-        {
-            if (IsAzure)
-                SetExecutionStrategy("System.Data.SqlClient", () => new SqlAzureExecutionStrategy());
-        }
-
     }
 }

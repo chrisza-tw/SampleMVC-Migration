@@ -26,7 +26,6 @@
 #endregion
 using System;
 using System.Collections.Generic;
-using System.Data.Entity;
 using System.Linq;
 using DataLayer.DataClasses;
 using DataLayer.Startup.Internal;
@@ -58,12 +57,13 @@ namespace DataLayer.Startup
             EfConfiguration.IsAzure = isAzure;
             _logger = GenericLibsBaseConfig.GetLogger("DataLayerInitialise");
 
-            //Initialiser for the database. Only used when first access is made
             if (canCreateDatabase)
-                Database.SetInitializer(new CreateDatabaseIfNotExists<SampleWebAppDb>());
-            else
-                //This initializer will not try to change the database
-                Database.SetInitializer(new NullDatabaseInitializer<SampleWebAppDb>());
+            {
+                using (var context = new SampleWebAppDb())
+                {
+                    context.Database.EnsureCreated();
+                }
+            }
         }
 
         public static void ResetBlogs(SampleWebAppDb context, TestDataSelection selection)
@@ -84,12 +84,14 @@ namespace DataLayer.Startup
             var bloggers = LoadDbDataFromXml.FormBlogsWithPosts(XmlBlogsDataFileManifestPath[selection]);
 
             context.Blogs.AddRange(bloggers);
-            var status = context.SaveChangesWithChecking();
-            if (!status.IsValid)
+            try
             {
-                _logger.CriticalFormat("Error when resetting courses data. Error:\n{0}",
-                    string.Join(",", status.Errors));
-                throw new FormatException("problem writing to database. See log.");
+                context.SaveChanges();
+            }
+            catch (Exception ex)
+            {
+                _logger.CriticalFormat("Error when resetting courses data. Error:\n{0}", ex.Message);
+                throw new FormatException("problem writing to database. See log.", ex);
             }
         }
 
