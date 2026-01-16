@@ -25,7 +25,6 @@
 // SOFTWARE.
 #endregion
 using System;
-using System.Diagnostics;
 using System.Threading;
 
 namespace SampleWebApp.Models
@@ -53,7 +52,7 @@ namespace SampleWebApp.Models
             WorkerThreads = workerThreads;
             AvailableThreads = availableThreads;
 
-            AvailableMbytes = (int)new PerformanceCounter("Memory", "Available MBytes", true).RawValue;
+            AvailableMbytes = 0;
 
             HeapMemoryUsedKbytes = (int)(GC.GetTotalMemory(true)/1000);
         }

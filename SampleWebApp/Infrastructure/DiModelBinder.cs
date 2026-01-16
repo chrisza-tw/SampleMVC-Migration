@@ -25,17 +25,40 @@
 // SOFTWARE.
 #endregion
 using System;
-using System.Web.Mvc;
+using System.Threading.Tasks;
+using Microsoft.AspNetCore.Mvc.ModelBinding;
 
 namespace SampleWebApp.Infrastructure
 {
-    public class DiModelBinder : DefaultModelBinder
+    public class DiModelBinder : IModelBinder
     {
-        protected override object CreateModel(ControllerContext controllerContext, ModelBindingContext bindingContext, Type modelType)
+        private readonly IServiceProvider _serviceProvider;
+
+        public DiModelBinder(IServiceProvider serviceProvider)
         {
-            return modelType.IsInterface
-                       ? DependencyResolver.Current.GetService(modelType)
-                       : base.CreateModel(controllerContext, bindingContext, modelType);
+            _serviceProvider = serviceProvider;
+        }
+
+        public Task BindModelAsync(ModelBindingContext bindingContext)
+        {
+            if (bindingContext == null)
+            {
+                throw new ArgumentNullException(nameof(bindingContext));
+            }
+
+            var modelType = bindingContext.ModelType;
+
+            if (modelType.IsInterface)
+            {
+                var service = _serviceProvider.GetService(modelType);
+                if (service != null)
+                {
+                    bindingContext.Result = ModelBindingResult.Success(service);
+                    return Task.CompletedTask;
+                }
+            }
+
+            return Task.CompletedTask;
         }
     }
 }

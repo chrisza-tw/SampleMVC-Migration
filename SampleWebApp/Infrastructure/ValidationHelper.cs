@@ -28,9 +28,10 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Reflection;
-using System.Web.Mvc;
 using GenericLibsBase;
 using GenericServices;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc.ModelBinding;
 
 namespace SampleWebApp.Infrastructure
 {
@@ -103,7 +104,7 @@ namespace SampleWebApp.Infrastructure
             if (emptyNameErrors.Any())
                 dict[string.Empty] = new { errors = emptyNameErrors };
 
-            var result = new JsonResult { Data = new { errorsDict = dict } };
+            var result = new JsonResult(new { errorsDict = dict });
 
             return result;
         }

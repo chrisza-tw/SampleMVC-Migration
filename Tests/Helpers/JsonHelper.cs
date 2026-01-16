@@ -28,7 +28,6 @@ using System;
 using System.ComponentModel.DataAnnotations;
 using System.Linq.Expressions;
 using System.Reflection;
-using System.Web.Helpers;
 using Newtonsoft.Json;
 using NUnit.Framework;
 
@@ -50,7 +49,7 @@ namespace Tests.Helpers
 
         public static string SerialiseToJson(this object data)
         {
-            return Json.Encode(data);
+            return JsonConvert.SerializeObject(data, Formatting.Indented);
         }
 
         public static string AssertJsonPropertyPresentAndReturnValue<TSource, TProperty>
@@ -80,12 +79,12 @@ namespace Tests.Helpers
             if (doesNotContain)
             {
                 if (startIndex == -1) return null;      //all good
-                Assert.Fail("The property '{0}' should NOT be in the in json string", stringToFind);
+                Assert.Fail(string.Format("The property '{0}' should NOT be in the in json string", stringToFind));
             }
 
             //otherwise we expect it to be in
             if (startIndex == -1)
-                Assert.Fail("Looked for '{0}' in json and could not find it", stringToFind);
+                Assert.Fail(string.Format("Looked for '{0}' in json and could not find it", stringToFind));
 
             //now return value after it
 

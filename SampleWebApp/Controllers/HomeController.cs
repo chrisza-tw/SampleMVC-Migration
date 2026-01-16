@@ -24,8 +24,8 @@
 // OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 // SOFTWARE.
 #endregion
-using System.Web.Mvc;
 using SampleWebApp.Models;
+using Microsoft.AspNetCore.Mvc;
 
 namespace SampleWebApp.Controllers
 {

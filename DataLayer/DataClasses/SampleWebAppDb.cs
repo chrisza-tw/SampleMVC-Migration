@@ -25,12 +25,12 @@
 // SOFTWARE.
 #endregion
 using System.Collections.Generic;
-using System.Data.Entity;
-using System.Data.Entity.Infrastructure;
-using System.Data.Entity.Validation;
 using System.Linq;
 using System.Runtime.CompilerServices;
+using System.Threading;
 using System.Threading.Tasks;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore.ChangeTracking;
 using DataLayer.DataClasses.Concrete;
 using DataLayer.DataClasses.Concrete.Helpers;
 using GenericServices;
@@ -40,7 +40,7 @@ using GenericServices;
 namespace DataLayer.DataClasses
 {
 
-    public class SampleWebAppDb : DbContext, IGenericServicesDbContext
+    public class SampleWebAppDb : DbContext, GenericServices.Core.IGenericSaveChanges
     {
         internal const string NameOfConnectionString = "SampleWebAppDb";
 
@@ -48,9 +48,44 @@ namespace DataLayer.DataClasses
         public DbSet<Post> Posts { get; set; }
         public DbSet<Tag> Tags { get; set; }
 
-        public SampleWebAppDb() : base("name=" + NameOfConnectionString) {}
+        public SampleWebAppDb() : base() {}
 
-        internal SampleWebAppDb(string connectionString) : base(connectionString) { }
+        public SampleWebAppDb(DbContextOptions<SampleWebAppDb> options) : base(options) { }
+
+        internal SampleWebAppDb(string connectionString) : base(GetOptions(connectionString)) { }
+
+        private static DbContextOptions<SampleWebAppDb> GetOptions(string connectionString)
+        {
+            var optionsBuilder = new DbContextOptionsBuilder<SampleWebAppDb>();
+            if (EfConfiguration.IsAzure)
+            {
+                optionsBuilder.UseSqlServer(connectionString, options => options.EnableRetryOnFailure());
+            }
+            else
+            {
+                optionsBuilder.UseSqlServer(connectionString);
+            }
+            return optionsBuilder.Options;
+        }
+
+        protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
+        {
+            if (!optionsBuilder.IsConfigured)
+            {
+                var connectionString = System.Configuration.ConfigurationManager.ConnectionStrings[NameOfConnectionString]?.ConnectionString;
+                if (!string.IsNullOrEmpty(connectionString))
+                {
+                    if (EfConfiguration.IsAzure)
+                    {
+                        optionsBuilder.UseSqlServer(connectionString, options => options.EnableRetryOnFailure());
+                    }
+                    else
+                    {
+                        optionsBuilder.UseSqlServer(connectionString);
+                    }
+                }
+            }
+        }
 
 
         /// <summary>
@@ -61,6 +96,7 @@ namespace DataLayer.DataClasses
         public override int SaveChanges()
         {
             HandleChangeTracking();
+            ValidateEntities();
             return base.SaveChanges();
         }
 
@@ -68,37 +104,39 @@ namespace DataLayer.DataClasses
         /// Same for async
         /// </summary>
         /// <returns></returns>
-        public override Task<int> SaveChangesAsync()
+        public override Task<int> SaveChangesAsync(CancellationToken cancellationToken = default)
         {
             HandleChangeTracking();
-            return base.SaveChangesAsync();
+            ValidateEntities();
+            return base.SaveChangesAsync(cancellationToken);
+        }
+
+        /// <summary>
+        /// Implementation for IGenericSaveChanges
+        /// </summary>
+        Task<int> GenericServices.Core.IGenericSaveChanges.SaveChangesAsync()
+        {
+            return SaveChangesAsync(default(CancellationToken));
         }
 
         /// <summary>
         /// This does validations that can only be done at the database level
         /// </summary>
-        /// <param name="entityEntry"></param>
-        /// <param name="items"></param>
-        /// <returns></returns>
-        protected override DbEntityValidationResult ValidateEntity(DbEntityEntry entityEntry,
-            IDictionary<object, object> items)
+        private void ValidateEntities()
         {
+            var tagEntries = ChangeTracker.Entries<Tag>()
+                .Where(e => e.State == EntityState.Added || e.State == EntityState.Modified);
 
-            if (entityEntry.Entity is Tag && (entityEntry.State == EntityState.Added || entityEntry.State == EntityState.Modified))
+            foreach (var entry in tagEntries)
             {
-                var tagToCheck = ((Tag)entityEntry.Entity);
+                var tagToCheck = entry.Entity;
 
-                //check for uniqueness of Tag's Slug property (note: because we may alter a Tag we need to exclude check against itself)
                 if (Tags.Any(x => x.TagId != tagToCheck.TagId && x.Slug == tagToCheck.Slug))
-                    return new DbEntityValidationResult(entityEntry,
-                                                        new List<DbValidationError>
-                                                            {
-                                                                new DbValidationError( "Slug",
-                                                                    string.Format( "The Slug on tag '{0}' must be unique and is already being used.", tagToCheck.Name))
-                                                            });
+                {
+                    throw new System.ComponentModel.DataAnnotations.ValidationException(
+                        string.Format("The Slug on tag '{0}' must be unique and is already being used.", tagToCheck.Name));
+                }
             }
-
-            return base.ValidateEntity(entityEntry, items);
         }
 
 
