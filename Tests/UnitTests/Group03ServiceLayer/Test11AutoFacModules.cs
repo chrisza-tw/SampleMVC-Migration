@@ -42,7 +42,7 @@ namespace Tests.UnitTests.Group03ServiceLayer
     public class Test11AutoFacModules
     {
 
-        [TestFixtureSetUp]
+        [OneTimeSetUp]
         public void FixtureSetUp()
         {
             using (var db = new SampleWebAppDb())
