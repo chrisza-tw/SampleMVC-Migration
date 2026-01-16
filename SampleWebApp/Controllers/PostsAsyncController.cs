@@ -28,13 +28,14 @@ using System.Collections.Generic;
 using System.Data.Entity;
 using System.Linq;
 using System.Threading.Tasks;
-using System.Web.Mvc;
 using DataLayer.DataClasses;
 using DataLayer.DataClasses.Concrete;
 using DataLayer.Startup;
 using GenericServices;
 using SampleWebApp.Infrastructure;
 using ServiceLayer.PostServices;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Html;
 
 namespace SampleWebApp.Controllers
 {
@@ -114,7 +115,7 @@ namespace SampleWebApp.Controllers
                 TempData["message"] = response.SuccessMessage;
             else
                 //else errors, so send back an error message
-                TempData["errorMessage"] = new MvcHtmlString(response.ErrorsAsHtml());
+                TempData["errorMessage"] = new HtmlString(response.ErrorsAsHtml());
            
             return RedirectToAction("Index");
         }

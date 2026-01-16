@@ -26,7 +26,6 @@
 #endregion
 using System;
 using System.Web;
-using System.Web.Mvc;
 using Autofac.Integration.Mvc;
 using GenericLibsBase;
 using SampleWebApp.Properties;

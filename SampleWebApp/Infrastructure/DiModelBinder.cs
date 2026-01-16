@@ -25,7 +25,6 @@
 // SOFTWARE.
 #endregion
 using System;
-using System.Web.Mvc;
 
 namespace SampleWebApp.Infrastructure
 {
