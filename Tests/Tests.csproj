@@ -33,6 +33,7 @@
     <PackageReference Include="DelegateDecompiler.EntityFrameworkCore" Version="0.33.1" />
     <PackageReference Include="Microsoft.EntityFrameworkCore" Version="9.0.0" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="9.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="9.0.0" />
     <PackageReference Include="GenericLibsBase" Version="1.0.1" />
     <PackageReference Include="GenericServices" Version="1.0.9" />
     <PackageReference Include="log4net" Version="3.2.0" />
