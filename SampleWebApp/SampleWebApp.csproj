@@ -12,7 +12,7 @@
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="Autofac" Version="9.0.0" />
-    <PackageReference Include="Autofac.Mvc5" Version="3.3.1" />
+    <PackageReference Include="Autofac.Extensions.DependencyInjection" Version="10.0.0" />
     <PackageReference Include="AutoMapper" Version="16.0.0" />
     <PackageReference Include="bootstrap" Version="3.3.2" />
     <PackageReference Include="DelegateDecompiler" Version="0.35.3" />
@@ -36,7 +36,7 @@
     <PackageReference Include="Microsoft.Owin.Security.MicrosoftAccount" Version="3.0.0" />
     <PackageReference Include="Microsoft.Owin.Security.Twitter" Version="2.1.0" />
     <PackageReference Include="Modernizr" Version="2.6.2" />
-    <PackageReference Include="Mono.Reflection" Version="1.0.0.0" />
+    <PackageReference Include="Mono.Reflection" Version="2.0.0" />
     <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
     <PackageReference Include="Respond" Version="1.2.0" />
     <PackageReference Include="System.ComponentModel.Annotations" Version="5.0.0" />

@@ -25,9 +25,11 @@
 // SOFTWARE.
 #endregion
 using System;
-using System.Web;
-using Autofac.Integration.Mvc;
+using Autofac;
 using GenericLibsBase;
+using Microsoft.AspNetCore.Builder;
+using Microsoft.Extensions.Configuration;
+using Microsoft.Extensions.DependencyInjection;
 using SampleWebApp.Properties;
 using ServiceLayer.Startup;
 
@@ -37,66 +39,54 @@ namespace SampleWebApp.Infrastructure
 
     public static class WebUiInitialise
     {
-        private const bool ResetIndentityDatabase = false;          //set this to true to reset content of Identity database
+        private const bool ResetIndentityDatabase = false;
 
-        //Note: This is also used when running locally
-        private const string WebWizLog4NetRelPath = "~/Log4Net.xml";
+        private const string WebWizLog4NetRelPath = "Log4Net.xml";
 
         public const string DatabaseConnectionStringName = "SampleWebAppDb";
 
-        /// <summary>
-        /// This provides the host we 
-        /// </summary>
         public static HostTypes HostType { get; private set; }
 
-        /// <summary>
-        /// This should be called at Startup
-        /// </summary>
-        public static void InitialiseThis(HttpApplication application)
+        public static void ConfigureServices(IServiceCollection services, IConfiguration configuration)
         {
+            Settings.Initialize(configuration);
             HostType = DecodeHostType(Settings.Default.HostTypeString);
-            //WebWiz does not allow drop/create database
             var canDropCreateDatabase = HostType != HostTypes.WebWiz;
 
-            SetupLogging(application, HostType);
+            SetupLogging(HostType);
 
-            //This runs the ServiceLayer initialise, whoes job it is to initialise any of the lower layers
-            //NOTE: This MUST to come before the setup of the DI because it relies on the configInfo being set up
-            ServiceLayerInitialise.InitialiseThis(HostType == HostTypes.Azure, canDropCreateDatabase); 
+            ServiceLayerInitialise.InitialiseThis(HostType == HostTypes.Azure, canDropCreateDatabase);
+        }
 
-            //This sets up the Autofac container for all levels in the program
-            var container = AutofacDi.SetupDependency();
+        public static void ConfigureContainer(ContainerBuilder builder)
+        {
+            builder.RegisterModule(new ServiceLayerModule());
+        }
 
-            //// Set the dependency resolver for MVC.
-            var mvcResolver = new AutofacDependencyResolver(container);
-            DependencyResolver.SetResolver(mvcResolver);
+        public static void Configure(IApplicationBuilder app)
+        {
         }
 
         private static HostTypes DecodeHostType(string hostTypeString)
         {
-            HostTypes hostType ;
+            HostTypes hostType;
             Enum.TryParse(hostTypeString, true, out hostType);
             return hostType;
         }
 
-        private static void SetupLogging(HttpApplication application, HostTypes hostType)
+        private static void SetupLogging(HostTypes hostType)
         {
-
             switch (hostType)
             {
                 case HostTypes.NotSet:
-                    //we do not set up the logging
                     break;
                 case HostTypes.LocalHost:
-                    //LocalHost uses WebWiz setup for log4Net
                 case HostTypes.WebWiz:
-                    //We set up the log4net settings from a local file and then assign the logger to GenericServices.GenericLoggerFactory
-                    var log4NetPath = application.Server.MapPath(WebWizLog4NetRelPath);
+                    var log4NetPath = System.IO.Path.Combine(AppContext.BaseDirectory, WebWizLog4NetRelPath);
                     log4net.Config.XmlConfigurator.ConfigureAndWatch(new System.IO.FileInfo(log4NetPath));
                     GenericLibsBaseConfig.SetLoggerMethod = name => new Log4NetGenericLogger(name);
                     break;
                 case HostTypes.Azure:
-                    //we use the TraceGenericLogger when in Azure
                     GenericLibsBaseConfig.SetLoggerMethod = name => new TraceGenericLogger(name);
                     break;
                 default:
